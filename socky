@@ -1,0 +1,35 @@
+def joc_aventura():
+    viata = 3
+    inventar = []
+
+    print("--- AVENTURA ȘOSETEI: EDIȚIA SUPRAVIEȚUIRII ---")
+    print(f"Viață: {viata} ❤️ | Inventar: {inventar}")
+
+    # SCENA 1: Bucătăria
+    print("\nEști sub masă. Vezi o 'agrafa' de birou pe jos.")
+    actiune = input("Ce faci? (ia agrafa / mergi inainte): ").lower()
+
+    if "ia" in actiune:
+        inventar.append("agrafa")
+        print("Sistem: Ai adăugat 'agrafa' în buzunarul tău invizibil de șosetă.")
+
+    # SCENA 2: Holul și Pisica
+    print("\nAjungi pe hol, dar o Pisică uriașă îți blochează calea!")
+    print("Pisica se pregătește să sară pe tine.")
+
+    if "agrafa" in inventar:
+        print("Norocul tău! Scoți agrafa și o gâdili pe nas. Pisica strănută și fuge.")
+        print("Ai trecut mai departe fără nicio zgârietură!")
+    else:
+        viata -= 1
+        print(f"Au! Pisica te-a prins cu gheara. Ai pierdut 1 punct de viață.")
+        print(f"Viață rămasă: {viata} ❤️")
+
+    # SCENA 3: Finalul
+    if viata > 0:
+        print("\nFELICITĂRI! Ai ajuns în coșul de rufe curate. Ești un erou!")
+    else:
+        print("\nDin păcate, ai devenit o jucărie pentru pisică. JOC TERMINAT.")
+
+joc_aventura()
+
